@@ -4,6 +4,26 @@ Ashes of the Damned, newest version first. Downloads: https://modwith.ai/aotd
 
 <!-- releases, newest first -->
 
+## [0.1.38](https://github.com/SickoHours/aotd-releases/releases/tag/v0.1.38) - 2026-11-29 (early access)
+
+A hotfix for the out-of-memory crash on PCs with less graphics memory.
+
+### Changed
+
+- The wonder weapons' textures are one size smaller, so Ashes uses about 30% less graphics memory when it loads. They look the same in your hands. This makes the "E_OUTOFMEMORY: Ran out of memory" crash less likely on PCs with less graphics memory, such as laptops with Intel graphics.
+
+### Known issues
+
+- On PCs with less graphics memory, like laptops with Intel graphics, the game can close with "E_OUTOFMEMORY: Ran out of memory" when Ashes loads or as a match starts, or stop responding later in it. This update makes it less likely. Workaround: Set Texture Quality to Low and close other programs.
+- After GAME OVER the server reloads the map, and a slower PC can time out during that reload and drop off the server. We're looking into it. Workaround: Join the server again from the server list.
+- The EU and US East servers can stall for a second or more at a time, which feels like lag. We're looking into it.
+- Joining from Plutonium's own server browser with Ashes loaded can freeze on the download after an update. Workaround: Join from the title screen's LIVE AOTD SERVERS list, or restart the game and join again.
+- Downed while inspecting a wonder weapon, you revive on a pistol. We're working on a fix. Workaround: The gun is still in your guns: switch back to it.
+- Leaving Ol' Tessie while she sits tilted at the edge of lava can set you down in the lava. Workaround: Walk out of it.
+- Reznov, Mason, Woods and Menendez don't speak yet. We're working on a fix.
+- At Ol' Tessie's Pack-a-Punch, a yellow "Pack-A-Punch Machine required" prompt can show even though Pack-a-Punch works. Workaround: Buy as normal.
+
+
 ## [0.1.37](https://github.com/SickoHours/aotd-releases/releases/tag/v0.1.37) - 2026-11-29 (early access)
 
 Ol' Tessie gets her new look and glowing Carcass headlights.
