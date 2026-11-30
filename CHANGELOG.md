@@ -4,6 +4,36 @@ Ashes of the Damned, newest version first. Downloads: https://modwith.ai/aotd
 
 <!-- releases, newest first -->
 
+## [0.1.40](https://github.com/SickoHours/aotd-releases/releases/tag/v0.1.40) - 2026-11-30 (early access)
+
+The perk update: five new perk machines on the map, perk machines that move like Black Ops 7's, and Melee Macchiato.
+
+### Added
+
+- Melee Macchiato (2,000 points), in Der Wunderfizz and at its own machine in Town's south alley: your quick melee becomes a bare-handed punch that kills an ordinary zombie in one hit on any round, hits up to four zombies in front of you, and throws the ones it kills.
+- With Melee Macchiato, your knife or the melee weapon you bought stays yours: buying one at a wall or packing it doesn't take the punch away. Like every perk, you lose it when you go down.
+- Perk machines on the map for Mule Kick (Nacht's start room), Widow's Wine (the machete cabin), Death Perception (the Town bank) and Wisp Tea. Each stays dark until the power is on, then sells its perk like any other machine. They're still in Der Wunderfizz too.
+- On the new machines, Mule Kick's guns, Wisp Tea's lanterns and Melee Macchiato's boxers move when you buy. Death Perception glows red and Melee Macchiato's front lights up once the power is on.
+
+### Changed
+
+- Vulture Aid sits folded until the power comes on, then opens its wings with its eyes lit, and rears up and strikes when you buy it.
+- Der Wunderfizz plays its show, with its dials, domes and fan, when you buy a perk from it.
+- Double Tap's saloon doors open and the cowboy fires when you buy it, then the doors shut again.
+- Speed Cola's lava rises when the power comes on and keeps flowing.
+
+### Known issues
+
+- On PCs with less graphics memory, like laptops with Intel graphics, the game can close with "E_OUTOFMEMORY: Ran out of memory" when Ashes loads or as a match starts, or stop responding later in it. Workaround: Set Texture Quality to Low and close other programs.
+- After GAME OVER the server reloads the map, and a slower PC can time out during that reload and drop off the server. We're looking into it. Workaround: Join the server again from the server list.
+- The EU and US East servers can stall for a second or more at a time, which feels like lag. We're looking into it.
+- Joining from Plutonium's own server browser with Ashes loaded can freeze on the download after an update. Workaround: Join from the title screen's LIVE AOTD SERVERS list, or restart the game and join again.
+- Downed while inspecting a wonder weapon, you revive on a pistol. We're working on a fix. Workaround: The gun is still in your guns: switch back to it.
+- Leaving Ol' Tessie while she sits tilted at the edge of lava can set you down in the lava. Workaround: Walk out of it.
+- Reznov, Mason, Woods and Menendez don't speak yet. We're working on a fix.
+- At Ol' Tessie's Pack-a-Punch, a yellow "Pack-A-Punch Machine required" prompt can show even though Pack-a-Punch works. Workaround: Buy as normal.
+
+
 ## [0.1.38](https://github.com/SickoHours/aotd-releases/releases/tag/v0.1.38) - 2026-11-29 (early access)
 
 A hotfix for the out-of-memory crash on PCs with less graphics memory.
