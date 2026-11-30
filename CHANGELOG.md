@@ -4,6 +4,26 @@ Ashes of the Damned, newest version first. Downloads: https://modwith.ai/aotd
 
 <!-- releases, newest first -->
 
+## [0.1.41](https://github.com/SickoHours/aotd-releases/releases/tag/v0.1.41) - 2026-11-30 (early access)
+
+Melee Macchiato now costs 6,000 points.
+
+### Changed
+
+- Melee Macchiato costs 6,000 points, at its own machine in Town's south alley and in Der Wunderfizz.
+
+### Known issues
+
+- On PCs with less graphics memory, like laptops with Intel graphics, the game can close with "E_OUTOFMEMORY: Ran out of memory" when Ashes loads or as a match starts, or stop responding later in it. Workaround: Set Texture Quality to Low and close other programs.
+- After GAME OVER the server reloads the map, and a slower PC can time out during that reload and drop off the server. We're looking into it. Workaround: Join the server again from the server list.
+- The EU and US East servers can stall for a second or more at a time, which feels like lag. We're looking into it.
+- Joining from Plutonium's own server browser with Ashes loaded can freeze on the download after an update. Workaround: Join from the title screen's LIVE AOTD SERVERS list, or restart the game and join again.
+- Downed while inspecting a wonder weapon, you revive on a pistol. We're working on a fix. Workaround: The gun is still in your guns: switch back to it.
+- Leaving Ol' Tessie while she sits tilted at the edge of lava can set you down in the lava. Workaround: Walk out of it.
+- Reznov, Mason, Woods and Menendez don't speak yet. We're working on a fix.
+- At Ol' Tessie's Pack-a-Punch, a yellow "Pack-A-Punch Machine required" prompt can show even though Pack-a-Punch works. Workaround: Buy as normal.
+
+
 ## [0.1.40](https://github.com/SickoHours/aotd-releases/releases/tag/v0.1.40) - 2026-11-30 (early access)
 
 The perk update: five new perk machines on the map, perk machines that move like Black Ops 7's, and Melee Macchiato.
